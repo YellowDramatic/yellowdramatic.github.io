@@ -1,0 +1,38 @@
+@font-face {
+  font-family: "DM Sans";
+  src: url("./fonts/dm-sans-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("./fonts/dm-sans-latin-500-normal.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("./fonts/dm-sans-latin-800-normal.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  --yd-system: system-ui, sans-serif;
+  --yd-brand: "DM Sans", var(--yd-system);
+  --yd-mono: ui-monospace, monospace;
+}
+.yd-app { font-family: var(--yd-system); }
+.yd-marketing { font-family: var(--yd-brand); }
+:where(.yd-app, .yd-marketing) :is(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--yd-brand);
+  font-weight: 800;
+}
+:where(.yd-app, .yd-marketing) :is(input, textarea, button, select) {
+  font-family: inherit;
+}
+:where(.yd-app, .yd-marketing) :is(pre, code, kbd, samp) {
+  font-family: var(--yd-mono);
+}

@@ -1,0 +1,49 @@
+.yd-soft {
+  --yd-gap: .5rem;
+  --yd-section-gap: 1.125rem;
+  --yd-group-padding: .875rem;
+  --yd-panel-padding: 1.375rem;
+  --yd-field-radius: 1rem;
+  --yd-group-radius: 1.375rem;
+  --yd-panel-radius: 1.875rem;
+  --yd-pill-radius: 2.5rem;
+  display: grid;
+  gap: var(--yd-section-gap);
+  padding: clamp(1rem, 4vw, var(--yd-panel-padding));
+  background: var(--yd-canvas);
+  color: var(--yd-text);
+  border-radius: var(--yd-panel-radius);
+  box-shadow: 0 8px 22px #1818150a;
+}
+.yd-soft .yd-group {
+  display: grid;
+  min-inline-size: 0;
+  gap: var(--yd-gap);
+  padding: var(--yd-group-padding);
+  border: 0;
+  border-radius: var(--yd-group-radius);
+  background: var(--yd-surface);
+  box-shadow: 0 2px 9px #1818150c;
+}
+.yd-soft :is(.yd-field, .yd-choice, .yd-primary) {
+  box-sizing: border-box;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  min-block-size: 2.75rem;
+  padding: .5rem .875rem;
+  border: 1px solid var(--yd-control);
+  border-radius: var(--yd-pill-radius);
+  background: var(--yd-surface);
+  color: var(--yd-text);
+  font: inherit;
+}
+.yd-soft .yd-field { border-radius: var(--yd-field-radius); }
+.yd-soft .yd-primary {
+  min-block-size: 3.125rem;
+  background: var(--yd-primary);
+  color: var(--yd-onPrimary);
+  border-color: currentColor;
+  font-weight: 700;
+}
+.yd-soft .yd-primary:enabled:active { background: var(--yd-pressed); }
+.yd-soft :focus-visible { outline: 3px solid var(--yd-focus); outline-offset: 3px; }

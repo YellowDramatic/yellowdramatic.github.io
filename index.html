@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YellowDramatic — Free, open-source apps that work offline</title>
+<meta name="description" content="YellowDramatic builds free, open-source apps for mobile, desktop and the web. They work offline, with no ads, tracking or data collection.">
+<link rel="canonical" href="https://yellowdramatic.org/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="YellowDramatic — Dramatically simple.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="YellowDramatic">
+<meta property="og:url" content="https://yellowdramatic.org/">
+<meta property="og:description" content="Free, open-source apps that work offline. No ads, no tracking, no data collection.">
+<meta property="og:image" content="https://yellowdramatic.org/open-graph.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="YellowDramatic. Dramatically simple. Free forever. Open source. No ads. No tracking.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://yellowdramatic.org/#studio","name":"YellowDramatic","alternateName":"Yellow Dramatic","url":"https://yellowdramatic.org/","logo":"https://yellowdramatic.org/apple-touch-icon.png","description":"An independent studio building free, open-source apps that work offline.","sameAs":["https://github.com/YellowDramatic","https://www.linkedin.com/company/yellowdramatic/"]},
+{"@type":"WebSite","name":"YellowDramatic","url":"https://yellowdramatic.org/","publisher":{"@id":"https://yellowdramatic.org/#studio"},"inLanguage":"en"}]}
+</script>
+<link rel="stylesheet" href="colors.css">
+<link rel="stylesheet" href="typography.css">
+<link rel="stylesheet" href="soft.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:var(--yd-canvas);color:var(--yd-text);font-size:1.08rem;line-height:1.55}
+.wrap{width:min(88%,1180px);margin:auto}
+header,nav,footer,.links{display:flex;align-items:center;justify-content:space-between;gap:2rem}
+header{padding:24px 0;border-bottom:1px solid var(--yd-control)}
+.logo{display:block;width:clamp(190px,19vw,250px);height:auto;margin-left:-5.7%}
+a{color:inherit;text-underline-offset:.24em;font-weight:500}
+nav a,footer a{padding-block:12px;font-size:1rem}
+nav a:not(:hover),footer a:not(:hover),.cta{text-decoration:none}
+a:focus-visible{outline:3px solid var(--yd-focus);outline-offset:4px}
+.hero{display:grid;grid-template-columns:56% 44%;align-items:center;padding:clamp(55px,6.3vw,95px) 0}
+.art{width:100%;height:auto}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(3rem,7.2vw,6.15rem);line-height:.99;letter-spacing:-.078em}
+h1 span{position:relative;display:inline-block}
+h1 svg{position:absolute;left:-2%;width:105%;bottom:-.18em;z-index:-1}
+.intro{font-size:clamp(1.16rem,1.65vw,1.45rem);max-width:37ch;margin:2.1rem 0 1.8rem;letter-spacing:-.025em}
+.links{justify-content:flex-start;gap:1.5rem;flex-wrap:wrap}
+.cta{display:inline-flex;align-items:center;gap:1.1rem;border-radius:999px;background:var(--yd-primary);color:#181815;padding:.87rem 1.5rem;font-weight:800;border:2px solid #181815;box-shadow:0 3px #181815}
+.cta:hover{background:var(--yd-pressed);transform:translateY(2px);box-shadow:none}
+.band{background:#ffea32;color:#181815;border-block:2px solid #181815}
+.band ul{display:flex;justify-content:space-between;align-items:center;padding:32px 0;list-style:none;gap:1rem;font-size:clamp(1.23rem,2.3vw,2rem);font-weight:800;letter-spacing:-.05em}
+.band li+li:before{content:"✳";margin-right:clamp(1rem,4.5vw,80px)}
+.story{padding:6rem 0;display:grid;grid-template-columns:1fr 1.12fr;gap:3rem}
+h2{font-size:clamp(2.4rem,4vw,4rem);line-height:1.06;letter-spacing:-.06em;max-width:14ch}
+.story p{font-size:1.2rem;max-width:50ch;margin-bottom:1.1rem}
+footer{border-top:1px solid var(--yd-control);padding:1.6rem 0;flex-wrap:wrap}
+@media(max-width:850px){.hero{grid-template-columns:58% 42%}.links{gap:1rem}.band li+li:before{margin-right:1rem}nav{gap:1rem}}
+@media(max-width:740px){
+header{padding:15px 0;gap:.25rem}.logo{width:clamp(145px,45vw,200px)}nav a:first-child{display:none}
+.hero,.story{grid-template-columns:1fr;gap:2rem;padding:3rem 0}
+h1{font-size:12.6vw}.art{max-width:360px;justify-self:center}.intro{margin:1.75rem 0 1.4rem}
+.band ul{display:grid;grid-template-columns:1fr 1fr;font-size:clamp(1rem,4.5vw,1.4rem);gap:.8rem .4rem;padding:1.5rem 0}
+.band li+li:before{content:none}.links{font-size:1rem}.cta{padding:.72rem 1rem;gap:.5rem}
+footer{gap:1rem}footer .links{gap:1rem}
+}
+</style>
+</head>
+<body class="yd-marketing">
+<header class="wrap">
+<picture><source media="(prefers-color-scheme:dark)" srcset="horizontal-dark.svg"><img class="logo" src="horizontal-light.svg" width="1400" height="300" alt="YellowDramatic"></picture>
+<nav aria-label="Main"><a href="#studio">Our studio</a><a href="https://github.com/YellowDramatic">GitHub ↗</a></nav>
+</header>
+<main>
+<section class="hero wrap" aria-labelledby="title">
+<div>
+<h1 id="title">Dramatically<br> <span>simple.<svg aria-hidden="true" viewBox="0 0 300 24"><path fill="#ffea32" d="M3 14Q126-9 290 8L299 16Q151 8 7 24Z"/></svg></span></h1>
+<p class="intro">We make free, open-source apps that work offline. For your phone, your computer and the web.</p>
+<div class="links"><a class="cta" href="https://www.linkedin.com/company/yellowdramatic/">Follow on LinkedIn <span aria-hidden="true">↗</span></a><a href="#studio">Why we build ↓</a></div>
+</div>
+<img class="art" src="sun.svg" width="520" height="450" alt="">
+</section>
+<div class="band"><ul class="wrap" aria-label="Our promises"><li>Free forever.</li><li>Open source.</li><li>No ads.</li><li>No tracking.</li></ul></div>
+<section class="story wrap" id="studio">
+<h2>Small tools for everyday tasks.</h2>
+<div><p>YellowDramatic is an independent software studio. As building software gets cheaper, we want to pass those savings on to you. Every feature in every app will be free.</p>
+<p>Our apps work offline and collect no user data. When we release an app, we’ll share the source code so you can see how it works, change it or build on it.</p>
+<p>We’re working on our first release. We’ll post the download and source links here when it’s ready.</p></div>
+</section>
+</main>
+<footer class="wrap"><strong>© 2026 YellowDramatic</strong><div class="links"><a href="https://github.com/YellowDramatic">GitHub ↗</a><a href="https://www.linkedin.com/company/yellowdramatic/">LinkedIn ↗</a></div></footer>
+</body></html>
